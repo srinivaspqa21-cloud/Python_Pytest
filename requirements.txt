@@ -1,0 +1,6 @@
+selenium==4.39.0
+webdriver-manager==4.0.2
+pytest==9.0.2
+Faker==38.2.0
+os==
+DateandTime
